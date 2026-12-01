@@ -14,11 +14,11 @@ x install openssh-portable
 
 ## Code insight
 
-Total: **171,860** lines of code across **592** files in the top 5 languages.
+Total: **171,861** lines of code across **592** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 124,684 | 18,960 | 15,930 | 310 |
+| C | 124,685 | 18,960 | 15,930 | 310 |
 | CHeader | 28,241 | 11,300 | 3,641 | 116 |
 | Sh | 12,088 | 1,736 | 1,987 | 134 |
 | Cpp | 1,759 | 301 | 271 | 24 |
@@ -30,8 +30,8 @@ Overall score: **7.6 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **SAST** (0/10) — no SAST tool detected
 
 ## Source
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,116 · **Forks**: 2,232 · **Open issues**: 0 · **Contributors**: 115
+- **Stars**: 4,121 · **Forks**: 2,233 · **Open issues**: 0 · **Contributors**: 115
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 154 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 14264
+- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 154 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 14265
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 12 | 0 | 0 | 140 |
-| last60d | 2026-10-01 | 0 | 0 | 26 | 0 | 0 | 285 |
-| 90d | 2026-09-01 | 0 | 0 | 29 | 0 | 0 | 374 |
-| last180d | 2026-06-03 | 0 | 0 | 38 | 0 | 0 | 555 |
-| 360d | 2025-12-05 | 0 | 0 | 49 | 0 | 0 | 829 |
-| last720d | 2024-12-10 | 0 | 0 | 64 | 0 | 0 | 1413 |
+| 30d | 2026-11-01 | 0 | 0 | 12 | 0 | 0 | 141 |
+| last60d | 2026-10-02 | 0 | 0 | 26 | 0 | 0 | 286 |
+| 90d | 2026-09-02 | 0 | 0 | 29 | 0 | 0 | 375 |
+| last180d | 2026-06-04 | 0 | 0 | 38 | 0 | 0 | 556 |
+| 360d | 2025-12-06 | 0 | 0 | 49 | 0 | 0 | 830 |
+| last720d | 2024-12-11 | 0 | 0 | 64 | 0 | 0 | 1414 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for openssh-portable lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:24:24Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:13:01Z._
