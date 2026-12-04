@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,123 · **Forks**: 2,235 · **Open issues**: 0 · **Contributors**: 115
+- **Stars**: 4,127 · **Forks**: 2,240 · **Open issues**: 0 · **Contributors**: 115
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 155 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 14265
+- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 157 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 14265
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 13 | 0 | 0 | 141 |
-| last60d | 2026-10-03 | 0 | 0 | 27 | 0 | 0 | 286 |
-| 90d | 2026-09-03 | 0 | 0 | 30 | 0 | 0 | 375 |
-| last180d | 2026-06-05 | 0 | 0 | 39 | 0 | 0 | 556 |
-| 360d | 2025-12-07 | 0 | 0 | 50 | 0 | 0 | 830 |
-| last720d | 2024-12-12 | 0 | 0 | 65 | 0 | 0 | 1414 |
+| 30d | 2026-11-04 | 0 | 0 | 11 | 0 | 0 | 141 |
+| last60d | 2026-10-05 | 0 | 0 | 30 | 0 | 0 | 286 |
+| 90d | 2026-09-05 | 0 | 0 | 33 | 0 | 0 | 375 |
+| last180d | 2026-06-07 | 0 | 0 | 41 | 0 | 0 | 556 |
+| 360d | 2025-12-09 | 0 | 0 | 52 | 0 | 0 | 830 |
+| last720d | 2024-12-14 | 0 | 0 | 66 | 0 | 0 | 1412 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for openssh-portable lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:25:09Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:17:34Z._
