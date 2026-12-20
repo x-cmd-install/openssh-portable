@@ -14,11 +14,11 @@ x install openssh-portable
 
 ## Code insight
 
-Total: **179,635** lines of code across **593** files in the top 5 languages.
+Total: **179,688** lines of code across **593** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 127,306 | 19,354 | 16,123 | 311 |
+| C | 127,359 | 19,367 | 16,124 | 311 |
 | CHeader | 32,607 | 15,085 | 4,121 | 116 |
 | Sh | 12,855 | 1,782 | 2,055 | 134 |
 | Cpp | 1,759 | 301 | 271 | 24 |
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,252 · **Forks**: 2,266 · **Open issues**: 0 · **Contributors**: 123
+- **Stars**: 4,254 · **Forks**: 2,269 · **Open issues**: 0 · **Contributors**: 123
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 113 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 14513
+- **Releases**: 0 · **Merged PRs**: 2 · **Open PRs**: 114 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 14527
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 13 | 0 | 0 | 364 |
-| last60d | 2026-10-20 | 0 | 0 | 23 | 0 | 0 | 487 |
-| 90d | 2026-09-20 | 0 | 0 | 26 | 0 | 0 | 557 |
-| last180d | 2026-06-22 | 0 | 0 | 32 | 0 | 0 | 772 |
-| 360d | 2025-12-24 | 0 | 0 | 41 | 0 | 0 | 1053 |
-| last720d | 2024-12-29 | 0 | 0 | 54 | 0 | 0 | 1659 |
+| 30d | 2026-11-20 | 0 | 0 | 14 | 0 | 0 | 318 |
+| last60d | 2026-10-21 | 0 | 0 | 24 | 0 | 0 | 496 |
+| 90d | 2026-09-21 | 0 | 0 | 27 | 0 | 0 | 558 |
+| last180d | 2026-06-23 | 0 | 0 | 33 | 0 | 0 | 748 |
+| 360d | 2025-12-25 | 0 | 0 | 42 | 0 | 0 | 1055 |
+| last720d | 2024-12-30 | 0 | 0 | 55 | 0 | 0 | 1673 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for openssh-portable lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:03:46Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:50:59Z._
