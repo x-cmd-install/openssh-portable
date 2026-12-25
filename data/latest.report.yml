@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-24T05:58:24Z
+  collectedAt: 2026-12-25T05:52:08Z
 timeline:
   created: 2014-01-17
   lastCommit: 2026-12-23
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 4262
+  star: 4265
   watcher: 133
-  fork: 2275
+  fork: 2277
   release: 0
   contributor: 126
-  pullRequest: 746
+  pullRequest: 747
   issue: 0
 language:
   C: 5222620
@@ -36,47 +36,47 @@ language:
 totalBytes: 7664268
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-25
     release: 0
     mergedPR: 0
-    openPR: 15
+    openPR: 16
     closedIssue: 0
     openIssue: 0
     commit: 363
   last60d:
-    since: 2026-10-25
+    since: 2026-10-26
     release: 0
     mergedPR: 0
-    openPR: 23
+    openPR: 24
     closedIssue: 0
     openIssue: 0
     commit: 541
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 0
     mergedPR: 0
-    openPR: 25
+    openPR: 26
     closedIssue: 0
     openIssue: 0
     commit: 603
   last180d:
-    since: 2026-06-27
+    since: 2026-06-28
     release: 0
     mergedPR: 0
-    openPR: 31
+    openPR: 32
     closedIssue: 0
     openIssue: 0
     commit: 793
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 0
     mergedPR: 0
-    openPR: 39
+    openPR: 40
     closedIssue: 0
     openIssue: 0
     commit: 1100
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 0
     mergedPR: 0
     openPR: 52
@@ -86,13 +86,13 @@ recent:
 total:
   release: 0
   mergedPR: 2
-  openPR: 110
+  openPR: 111
   closedIssue: 0
   openIssue: 0
   commit: 14572
 ---
 path: /home/runner/.x-repo/github.com/openssh/openssh-portable
-collectedAt: 2026-12-24T05:58:40Z
+collectedAt: 2026-12-25T05:52:21Z
 loc:
   C:
     code: 132132
