@@ -2,12 +2,12 @@ about:
   description: "Portable OpenSSH"
   license: NOASSERTION
   homepage: 
-  head: dbd1ae3
+  head: af99465
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:41:08Z
+  collectedAt: 2027-01-02T05:57:51Z
 timeline:
   created: 2014-01-17
   lastCommit: 2027-01-01
@@ -15,84 +15,84 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 4283
+  star: 4285
   watcher: 133
-  fork: 2288
+  fork: 2292
   release: 0
   contributor: 126
-  pullRequest: 768
+  pullRequest: 769
   issue: 0
 language:
-  C: 5223174
+  C: 5223575
   C++: 1206562
-  Shell: 584179
-  Roff: 360351
+  Shell: 584146
+  Roff: 360355
   M4: 175107
   Makefile: 75409
   HTML: 22582
   Awk: 8740
   KRL: 7037
   Dockerfile: 2109
-totalBytes: 7665250
+totalBytes: 7665622
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 32
     closedIssue: 0
     openIssue: 0
-    commit: 290
+    commit: 296
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 41
     closedIssue: 0
     openIssue: 0
-    commit: 461
+    commit: 467
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
-    openPR: 43
+    openPR: 44
     closedIssue: 0
     openIssue: 0
-    commit: 612
+    commit: 618
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
-    openPR: 49
+    openPR: 50
     closedIssue: 0
     openIssue: 0
-    commit: 787
+    commit: 793
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
-    openPR: 56
+    openPR: 57
     closedIssue: 0
     openIssue: 0
-    commit: 1118
+    commit: 1124
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
-    openPR: 69
+    openPR: 70
     closedIssue: 0
     openIssue: 0
-    commit: 1739
+    commit: 1745
 total:
   release: 0
   mergedPR: 2
-  openPR: 128
+  openPR: 129
   closedIssue: 0
   openIssue: 0
-  commit: 14593
+  commit: 14599
 ---
 path: /home/runner/.x-repo/github.com/openssh/openssh-portable
-collectedAt: 2027-01-01T06:41:18Z
+collectedAt: 2027-01-02T05:58:02Z
 loc:
   C:
     code: 132142
